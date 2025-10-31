@@ -140,3 +140,4 @@ You are free to use, modify, and distribute it with proper attribution.
 ---
 
 ### ⭐ If you found this project useful, please consider giving it a star on GitHub!
+# crypto
